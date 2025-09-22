@@ -1,6 +1,6 @@
 Streamlit
 
-DeepFace
+deepface
 
 opencv-python-headless
 
